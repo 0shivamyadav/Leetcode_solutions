@@ -33,6 +33,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0641-design-circular-deque/) | Medium |
 | [1122-relative-sort-array](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -118,6 +119,7 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0641-design-circular-deque/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,9 +154,11 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0641-design-circular-deque/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
+| [0641-design-circular-deque](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0641-design-circular-deque/) | Medium |
 <!---LeetCode Topics End-->
