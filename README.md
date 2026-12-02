@@ -90,6 +90,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
@@ -102,6 +103,7 @@
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
@@ -116,6 +118,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0023-merge-k-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0206-reverse-linked-list/) | Easy |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
@@ -161,4 +164,12 @@
 | ------- | ------- |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0641-design-circular-deque/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Tournament Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
 <!---LeetCode Topics End-->
