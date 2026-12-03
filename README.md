@@ -34,6 +34,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0641-design-circular-deque/) | Medium |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [1122-relative-sort-array](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -86,6 +87,7 @@
 | ------- | ------- |
 | [0275-h-index-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0275-h-index-ii/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
