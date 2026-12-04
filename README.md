@@ -30,6 +30,7 @@
 | [0274-h-index](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0274-h-index/) | Medium |
 | [0275-h-index-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0275-h-index-ii/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0350-intersection-of-two-arrays-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
@@ -44,12 +45,14 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0205-isomorphic-strings](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0205-isomorphic-strings/) | Easy |
+| [0350-intersection-of-two-arrays-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1122-relative-sort-array](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1122-relative-sort-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0274-h-index](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0274-h-index/) | Medium |
+| [0350-intersection-of-two-arrays-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [1122-relative-sort-array](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1122-relative-sort-array/) | Easy |
 ## Counting Sort
@@ -87,6 +90,7 @@
 | ------- | ------- |
 | [0275-h-index-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0275-h-index-ii/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [0350-intersection-of-two-arrays-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1283-find-the-smallest-divisor-given-a-threshold/) | Medium |
 ## Divide and Conquer
@@ -128,6 +132,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Stack
