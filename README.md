@@ -14,6 +14,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0205-isomorphic-strings](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0504-base-7](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0504-base-7/) | Easy |
 | [0844-backspace-string-compare](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
@@ -133,6 +134,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0350-intersection-of-two-arrays-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/2000-reverse-prefix-of-word/) | Easy |
@@ -181,4 +183,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
