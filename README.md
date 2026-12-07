@@ -15,6 +15,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0006-zigzag-conversion](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0006-zigzag-conversion/) | Medium |
 | [0205-isomorphic-strings](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0504-base-7](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0504-base-7/) | Easy |
 | [0844-backspace-string-compare](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
