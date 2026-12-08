@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0002-add-two-numbers/) | Medium |
+| [0043-multiply-strings](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0043-multiply-strings/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0504-base-7](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0504-base-7/) | Easy |
 | [1922-count-good-numbers](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/1922-count-good-numbers/) | Medium |
@@ -16,6 +17,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0006-zigzag-conversion](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0006-zigzag-conversion/) | Medium |
+| [0043-multiply-strings](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0043-multiply-strings/) | Medium |
 | [0205-isomorphic-strings](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0205-isomorphic-strings/) | Easy |
 | [0504-base-7](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0504-base-7/) | Easy |
 | [0844-backspace-string-compare](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
@@ -150,6 +152,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0043-multiply-strings/) | Medium |
 | [0844-backspace-string-compare](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [3360-stone-removal-game](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/3360-stone-removal-game/) | Easy |
