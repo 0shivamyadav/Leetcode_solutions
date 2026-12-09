@@ -132,6 +132,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0206-reverse-linked-list/) | Easy |
+| [0237-delete-node-in-a-linked-list](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0622-design-circular-queue](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0622-design-circular-queue/) | Medium |
 | [0641-design-circular-deque](https://github.com/0shivamyadav/Leetcode_solutions/tree/main/0641-design-circular-deque/) | Medium |
 ## Two Pointers
